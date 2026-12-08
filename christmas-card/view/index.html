@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEi 聖誕動態賀卡</title>
+<meta name="claude:search" content="An animated Christmas greeting card in a children's picture-book style, shown on one page for viewing on a phone. It shows a Christmas tree with blinking lights, a waving snowman, Santa's sleigh and falling snow in red, green and gold. Viewers can long-press the card to save the GIF.">
+<style>
+/* VOICE: warm, festive, simple — one lovely object on one screen
+   IDEA: a greeting card laid on a red tablecloth
+   PICTURE: the animated GIF card itself
+   COLOUR and TYPE: Christmas red field, cream text, Huninn-like rounded sans
+   LAYOUT: card centred, short instructions below */
+:root{color-scheme:light dark;--bg:light-dark(#c81f2b,#5a0d14);--ink:#fff8e7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;overflow-x:clip;
+  background-image:radial-gradient(circle,rgba(255,255,255,.18) 2px,transparent 2.5px);background-size:34px 34px}
+main{max-width:640px;margin:0 auto;padding:20px 12px 36px;text-align:center}
+img{display:block;width:100%;max-width:600px;height:auto;margin:0 auto;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+p{margin:18px auto 0;max-width:34em;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+  <img src="card.gif" width="600" height="720" alt="Merry Christmas! 聖誕快樂 ★ 新年快樂 — TEi Composites 全體同仁 敬賀">
+  <p>手機上長按賀卡即可「儲存圖片」，之後可在 Outlook App 寫信時插入此圖片。</p>
+</main>
+</body>
+</html>
